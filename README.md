@@ -1,26 +1,7 @@
-[![](https://img.shields.io/badge/Download-111?logo=Visual-Studio-Code&style=for-the-badge)](https://github.com/creator-nahid/game-optimization/releases)
+[![](https://img.shields.io/badge/Download-111?logo=Visual-Studio-Code&style=for-the-badge)]([https://github.com/creator-nahid/game-optimization/releases](https://github.com/creator-nahid/system-optimization/releases))
 
 ## Optimization for Desktops
-One of the best system optimization program that improves any game frames and internet speed.<br>
-*For best results, launch this program at startup.*<br>
-<img width="978" height="514" alt="image" src="https://github.com/user-attachments/assets/918e2dea-23bd-4683-b5d1-99a10d78ddf7" />
+Every fresh installation of windows includes multiple bloatware applications and unnecessary windows options that are turned on. This program removes all the applications are unnecessary and might be slowing down your computer without hurting any future application installation. You will gain lower ram usage, higher system storage, faster windows boot up, and less cpu usage after this running this (expected performance increase of 15%). Works perfectly on both performance desktops and older laptops. Both programs are attached together in a zip file (windows cleanup & system cleanup).<br><br>
+<img width="1058" height="727" alt="Screenshot 2026-12-28 at 9 34 55 PM" src="https://github.com/user-attachments/assets/135930ca-de21-495e-8740-1ae11ed04a31" />
 
-**Requirements**<br>
-Windows 11<br>
-
-**Supports**<br>
-- Epic Games<br>
-- Riot Games<br>
-- Steam<br>
-- Rockstar Games<br>
-
-**How to Use**<br>
-Having trouble launching the program? Follow the steps!
-
-1. Download the program by clicking "Download" above.
-2. Close any game that is currently running.
-3. Right-click and run as administrator.
-4. Let the program do it's thing. This should take only about 30 seconds!
-5. Your finished, you can now launch a game!
-
-> This project is original and created to help builders get higher frames and reduce internet issues. This program may close out all opened programs.
+**Supports:** Windows 11, Windows 11 Pro, & Windows 11 Home<br>
