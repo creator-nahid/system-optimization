@@ -6,7 +6,7 @@ Every fresh installation of windows includes multiple bloatware applications and
 <hr>
 
 ### Windows Cleanup Tool (WinCleanup.zip)<br>
-<img width="1056" height="731" alt="Screenshot 2026-12-29 at 9 34 55 PM" src="https://github.com/user-attachments/assets/f524979a-11b6-403e-b5fb-941a96a1926e" />
+<img width="1057" height="723" alt="Screenshot 2026-12-30 at 8 03 19 PM" src="https://github.com/user-attachments/assets/bfb98f99-b556-4ae2-be34-4b1f5d8098e8" />
 <br>
 
 **How to Use**<br>
@@ -18,4 +18,5 @@ Follow these steps to optimize your windows:
 <hr>
 
 ### System Cleanup Tool (SysCleanup.zip)<br>
-<img width="1056" height="747" alt="Screenshot 2026-12-29 at 9 34 14 PM" src="https://github.com/user-attachments/assets/57edc095-bc6d-4033-8ad4-3ba7fd263dc2" />
+<img width="1056" height="743" alt="Screenshot 2026-12-30 at 8 04 34 PM" src="https://github.com/user-attachments/assets/4dd0976e-7ed3-42ab-996a-587712fc0840" />
+
