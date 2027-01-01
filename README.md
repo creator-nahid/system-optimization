@@ -12,9 +12,9 @@ Every fresh installation of windows includes multiple bloatware applications and
 **How to Use**<br>
 Follow these steps to optimize your windows:
 1. Perform a clean installation of Windows 11.
-2. Update your Windows installation to the latest available version. (Settings ->
+2. Update your Windows installation to the latest available version. (Settings -> Windows Update -> Update)
 3. Launch the program and configure the settings according to your personal preferences.
-4. Use this program only ONCE to prevent causing issues with windows.<br>
+4. Use this program only ONCE to prevent causing future issues with windows.<br>
 <hr>
 
 ### System Cleanup Tool (SysCleanup.zip)<br>
